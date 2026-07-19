@@ -20,15 +20,16 @@ export function Hero() {
       <div className="shell relative">
         <Reveal className="mx-auto max-w-prose text-center">
           <h1 className="display mx-auto text-[clamp(2.6rem,6.2vw,4.15rem)] text-ink">
-            Make paid media management
-            <br className="hidden sm:block" /> your unfair advantage.
+            Turn every Ad day&nbsp;
+            <br className="hidden sm:block" />
+            into a Winday.
           </h1>
         </Reveal>
 
         <Reveal delay={0.08} className="mx-auto mt-6 max-w-[54ch] text-center">
           <p className="text-[18px] leading-relaxed text-ink/65">
-            The command center for independent paid media. Wrangle every platform, every client and
-            every budget from one calm, quick place — and let agents do the busywork.
+            Winday is your command center for running Smart Paid Media Campaigns across every ad
+            platform.
           </p>
         </Reveal>
 
@@ -38,7 +39,7 @@ export function Hero() {
             <ArrowRight className="h-4 w-4" />
           </a>
           <a href="#platforms" className="btn-secondary">
-            Discover the products
+            Discover the features
             <ArrowRight className="h-4 w-4" />
           </a>
         </Reveal>
