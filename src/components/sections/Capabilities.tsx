@@ -35,20 +35,20 @@ export function Capabilities() {
         <Reveal className="flex flex-col items-center text-center">
           <SparkMark className="h-7 w-7 text-ink" />
           <h2 className="display mt-8 text-[clamp(2.2rem,4.6vw,3.4rem)] text-ink">
-            Three ways to win your day.
+            Core capabilities
           </h2>
           <p className="mt-5 max-w-[48ch] text-[18px] leading-relaxed text-ink/55">
             The essentials, up front — a quick tour of what Winday does before we get into the detail.
           </p>
         </Reveal>
 
-        <div className="mt-16 grid gap-y-12 sm:mt-20 md:grid-cols-3 md:gap-0">
+        <div className="mx-auto mt-14 grid max-w-4xl gap-y-12 sm:mt-16 md:grid-cols-3 md:gap-0">
           {ITEMS.map((item, i) => (
             <Reveal
               key={item.title}
               delay={0.06 * i}
               className={cn(
-                'md:border-t md:px-9 md:pt-12',
+                'md:px-8',
                 i === 0 ? 'md:pl-0' : 'md:border-l',
                 i === ITEMS.length - 1 && 'md:pr-0',
               )}
