@@ -10,7 +10,11 @@ type AreaChartProps = {
   className?: string
 }
 
-/** Smooth area chart that morphs when `values` change. */
+/**
+ * Smooth area chart that morphs when `values`/`color` change.
+ * Styled to match the real Winday Data PerformanceChart: dashed grid on the
+ * sand-200 border colour, a soft top-down gradient fill and a 2px stroke.
+ */
 export function AreaChart({ values, color, width = 640, height = 180, className }: AreaChartProps) {
   const id = useId().replace(/:/g, '')
   const { line, area } = buildSmoothPath(values, width, height, 10)
@@ -25,21 +29,21 @@ export function AreaChart({ values, color, width = 640, height = 180, className 
     >
       <defs>
         <linearGradient id={`fill-${id}`} x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stopColor={color} stopOpacity="0.22" />
-          <stop offset="100%" stopColor={color} stopOpacity="0" />
+          <stop offset="0%" stopColor={color} stopOpacity="0.3" />
+          <stop offset="100%" stopColor={color} stopOpacity="0.02" />
         </linearGradient>
       </defs>
-      {/* gridlines */}
-      {[0.25, 0.5, 0.75].map((g) => (
+      {/* dashed gridlines (chart-grid = sand200 #E8E6E0) */}
+      {[0.2, 0.4, 0.6, 0.8].map((g) => (
         <line
           key={g}
           x1="0"
           x2={width}
           y1={height * g}
           y2={height * g}
-          stroke="#26251e"
-          strokeOpacity="0.06"
+          stroke="#E8E6E0"
           strokeWidth="1"
+          strokeDasharray="3 3"
         />
       ))}
       <motion.path
@@ -52,10 +56,10 @@ export function AreaChart({ values, color, width = 640, height = 180, className 
         d={line}
         fill="none"
         stroke={color}
-        strokeWidth="2.5"
+        strokeWidth="2"
         strokeLinecap="round"
         strokeLinejoin="round"
-        animate={{ d: line }}
+        animate={{ d: line, stroke: color }}
         transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
       />
     </svg>

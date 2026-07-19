@@ -2,6 +2,7 @@ import { ArrowRight } from 'lucide-react'
 import { Reveal } from './ui/Reveal'
 import { PainterlyBackground } from './ui/PainterlyBackground'
 import { ProductFrame } from './ui/ProductFrame'
+import { ScaledPreview } from './ui/ScaledPreview'
 import { DashboardDemo } from './demos/DashboardDemo'
 
 export function Hero() {
@@ -51,13 +52,10 @@ export function Hero() {
           <div className="relative overflow-hidden rounded-[16px] p-5 sm:p-9 lg:p-12">
             <PainterlyBackground variant="lavender" />
             <div className="relative flex justify-center">
-              <ProductFrame
-                tone="paper"
-                className="h-[600px] w-full max-w-[1140px] sm:h-[620px]"
-              >
-                <div className="h-full overflow-x-auto">
+              <ProductFrame tone="paper" className="w-full max-w-[1160px]">
+                <ScaledPreview baseWidth={1160} baseHeight={720}>
                   <DashboardDemo />
-                </div>
+                </ScaledPreview>
               </ProductFrame>
             </div>
           </div>
