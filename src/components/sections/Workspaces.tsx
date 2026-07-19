@@ -9,7 +9,7 @@ export function Workspaces() {
     <section id="workspaces" className="shell scroll-mt-24 py-16 sm:py-24">
       <Reveal>
         {/* Boxed "encadré" panel (Cursor-style) holding the copy + preview */}
-        <div className="overflow-hidden rounded-[24px] border border-ink/10 bg-surface/50">
+        <div className="overflow-hidden rounded-[12px] border border-ink/10 bg-surface/50">
           <div className="grid items-center gap-8 p-6 sm:p-10 lg:grid-cols-[minmax(0,26rem)_1fr] lg:gap-12 lg:p-12">
             <SectionHeading
               eyebrow="Multi-workspace"
@@ -22,7 +22,7 @@ export function Workspaces() {
             {/* Preview sits in its own container over a background image
                 (placeholder painting for now — swap for the shared image via
                 PainterlyBackground's `image` prop). */}
-            <div className="relative overflow-hidden rounded-[18px] p-5 sm:p-8">
+            <div className="relative overflow-hidden rounded-[12px] p-5 sm:p-8">
               <PainterlyBackground variant="sunset" />
               <div className="relative flex justify-center">
                 <ProductFrame tone="paper" className="h-[420px] w-full max-w-[560px]">

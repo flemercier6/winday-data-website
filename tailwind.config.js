@@ -32,7 +32,7 @@ export default {
         soft: '0 1px 2px rgba(38,37,30,0.06), 0 1px 1px rgba(38,37,30,0.04)',
       },
       borderRadius: {
-        card: '10px',
+        card: '12px',
       },
       maxWidth: {
         shell: '1300px',

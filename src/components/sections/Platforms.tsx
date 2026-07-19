@@ -59,7 +59,7 @@ function PlatformChip({ name, Logo, soon }: Item) {
   return (
     <span
       className={cn(
-        'inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-[14px] font-medium',
+        'inline-flex items-center gap-2 rounded-[12px] border px-3 py-1.5 text-[14px] font-medium',
         soon ? 'border-ink/[0.08] text-ink/45' : 'border-ink/[0.12] bg-paper text-ink/80',
       )}
     >

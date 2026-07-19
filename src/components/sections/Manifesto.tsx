@@ -38,7 +38,7 @@ export function Manifesto() {
       <div className="mt-16 grid gap-6 sm:grid-cols-3">
         {VALUES.map((v, i) => (
           <Reveal key={v.title} delay={i * 0.08}>
-            <div className="flex h-full flex-col rounded-2xl border bg-surface/50 p-6">
+            <div className="flex h-full flex-col rounded-[12px] border bg-surface/50 p-6">
               <span className="mb-4 grid h-10 w-10 place-items-center rounded-xl bg-ink text-paper">
                 <v.icon className="h-5 w-5" strokeWidth={1.75} />
               </span>

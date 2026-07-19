@@ -34,7 +34,7 @@ export function Roadmap() {
   return (
     <section id="roadmap" className="scroll-mt-24 py-16 sm:py-24">
       <div className="shell">
-        <div className="relative overflow-hidden rounded-[24px] px-6 py-14 sm:px-12 sm:py-20">
+        <div className="relative overflow-hidden rounded-[12px] px-6 py-14 sm:px-12 sm:py-20">
           <PainterlyBackground variant="sunset" />
           {/* soft paper scrim so text stays legible over the painting */}
           <div className="absolute inset-0 bg-paper/55" aria-hidden="true" />

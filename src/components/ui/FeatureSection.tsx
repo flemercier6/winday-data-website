@@ -33,7 +33,7 @@ function MediaStage({
 }) {
   if (painterly) {
     return (
-      <div className={cn('relative overflow-hidden rounded-[16px] p-5 sm:p-8', className)}>
+      <div className={cn('relative overflow-hidden rounded-[12px] p-5 sm:p-8', className)}>
         <PainterlyBackground variant={painterly} />
         <div className="relative">{children}</div>
       </div>

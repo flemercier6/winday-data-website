@@ -88,7 +88,7 @@
 
   /* Pill buttons from the design system */
   .btn {
-    @apply inline-flex items-center justify-center gap-1.5 rounded-full font-sans text-[15px] font-medium
+    @apply inline-flex items-center justify-center gap-1.5 rounded-[12px] font-sans text-[15px] font-medium
       leading-none transition-all duration-200 ease-out cursor-pointer select-none;
     padding: 13px 22px;
   }

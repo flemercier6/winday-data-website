@@ -49,7 +49,7 @@ export function Hero() {
       {/* Product container: painterly bg + floating browser window */}
       <div className="shell relative mt-14 sm:mt-16">
         <Reveal delay={0.1}>
-          <div className="relative overflow-hidden rounded-[16px] p-5 sm:p-9 lg:p-12">
+          <div className="relative overflow-hidden rounded-[12px] p-5 sm:p-9 lg:p-12">
             <PainterlyBackground variant="lavender" />
             <div className="relative flex justify-center">
               <ProductFrame tone="paper" className="w-full max-w-[1010px]">
