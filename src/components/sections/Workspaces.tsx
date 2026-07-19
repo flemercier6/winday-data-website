@@ -22,10 +22,10 @@ export function Workspaces() {
             {/* Preview sits in its own container over a background image
                 (placeholder painting for now — swap for the shared image via
                 PainterlyBackground's `image` prop). */}
-            <div className="relative overflow-hidden rounded-[12px] p-5 sm:p-8">
+            <div className="relative overflow-hidden rounded-[12px] p-6 sm:p-10">
               <PainterlyBackground variant="sunset" />
               <div className="relative flex justify-center">
-                <ProductFrame tone="paper" className="h-[420px] w-full max-w-[560px]">
+                <ProductFrame tone="paper" className="h-[520px] w-full max-w-[560px]">
                   <div className="h-full overflow-auto">
                     <WorkspaceDemo />
                   </div>
