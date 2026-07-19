@@ -1,13 +1,22 @@
 import { Reveal } from './ui/Reveal'
+import {
+  LinkedInLogo,
+  GoogleLogo,
+  RedditLogo,
+  MetaLogo,
+  TikTokLogo,
+  MicrosoftLogo,
+  McpMark,
+} from './ui/logos'
 
 const PLATFORMS = [
-  { name: 'LinkedIn Ads', dot: '#0a66c2' },
-  { name: 'Google Ads', dot: '#c9992a' },
-  { name: 'Reddit Ads', dot: '#ff4500' },
-  { name: 'Meta', dot: '#3b6bd6' },
-  { name: 'TikTok Ads', dot: '#111111' },
-  { name: 'Microsoft Ads', dot: '#3f7d5b' },
-  { name: 'MCP', dot: '#7a5cc0' },
+  { name: 'LinkedIn Ads', Logo: LinkedInLogo },
+  { name: 'Google Ads', Logo: GoogleLogo },
+  { name: 'Reddit Ads', Logo: RedditLogo },
+  { name: 'Meta', Logo: MetaLogo },
+  { name: 'TikTok Ads', Logo: TikTokLogo },
+  { name: 'Microsoft Ads', Logo: MicrosoftLogo },
+  { name: 'MCP', Logo: McpMark },
 ]
 
 function Row() {
@@ -15,7 +24,7 @@ function Row() {
     <ul className="flex shrink-0 items-center gap-10 pr-10">
       {PLATFORMS.map((p) => (
         <li key={p.name} className="flex items-center gap-2.5 whitespace-nowrap">
-          <span className="h-2 w-2 rounded-full" style={{ background: p.dot }} />
+          <p.Logo size={22} className="opacity-90" />
           <span className="font-sans text-[16px] font-medium text-ink/55">{p.name}</span>
         </li>
       ))}

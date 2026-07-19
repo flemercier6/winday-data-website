@@ -47,13 +47,12 @@ export function Hero() {
       {/* Product container: painterly bg + floating browser window */}
       <div className="shell relative mt-14 sm:mt-16">
         <Reveal delay={0.1}>
-          <div className="relative overflow-hidden rounded-[16px] p-6 sm:p-10 lg:p-14">
+          <div className="relative overflow-hidden rounded-[16px] p-5 sm:p-9 lg:p-12">
             <PainterlyBackground variant="lavender" />
             <div className="relative flex justify-center">
               <ProductFrame
-                url="app.winday.co/linkup/dashboard"
                 tone="paper"
-                className="h-[520px] w-full max-w-[1080px] sm:h-[560px]"
+                className="h-[600px] w-full max-w-[1140px] sm:h-[620px]"
               >
                 <div className="h-full overflow-x-auto">
                   <DashboardDemo />
