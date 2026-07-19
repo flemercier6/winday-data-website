@@ -9,7 +9,7 @@ const COLUMNS: { title: string; links: string[] }[] = [
 
 export function Footer() {
   return (
-    <footer className="border-t border-ink/[0.08] bg-surface/40">
+    <footer className="border-t border-ink/[0.08] bg-paper">
       <div className="shell py-16">
         <div className="grid gap-10 lg:grid-cols-[1.4fr_repeat(4,1fr)]">
           <div className="max-w-[16rem]">

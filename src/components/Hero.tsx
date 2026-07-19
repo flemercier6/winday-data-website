@@ -34,13 +34,13 @@ export function Hero() {
           </p>
         </Reveal>
 
-        <Reveal delay={0.16} className="mt-8 flex flex-wrap items-center justify-center gap-3">
-          <a href="#get-started" className="btn-primary">
-            Get started
+        <Reveal delay={0.16} className="mt-8 flex flex-wrap items-center justify-center gap-2">
+          <a href="#platforms" className="btn-ghost">
+            Discover the features
             <ArrowRight className="h-4 w-4" />
           </a>
-          <a href="#platforms" className="btn-secondary">
-            Discover the features
+          <a href="#get-started" className="btn-primary">
+            Get started
             <ArrowRight className="h-4 w-4" />
           </a>
         </Reveal>
@@ -52,7 +52,7 @@ export function Hero() {
           <div className="relative overflow-hidden rounded-[16px] p-5 sm:p-9 lg:p-12">
             <PainterlyBackground variant="lavender" />
             <div className="relative flex justify-center">
-              <ProductFrame tone="paper" className="w-full max-w-[1160px]">
+              <ProductFrame tone="paper" className="w-full max-w-[1010px]">
                 <ScaledPreview baseWidth={1160} baseHeight={720}>
                   <DashboardDemo />
                 </ScaledPreview>

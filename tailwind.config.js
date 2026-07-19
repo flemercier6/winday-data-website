@@ -5,7 +5,7 @@ export default {
     extend: {
       colors: {
         // Winday Data design system (from Figma design system)
-        paper: '#f7f7f4', // main page background (warm cream)
+        paper: '#f5f4f0', // main page background (matches the footer tone)
         surface: '#f2f1ed', // container / card background
         chalk: '#e6e5e0', // secondary button / subtle fill
         ink: '#26251e', // primary text (warm near-black) — use /60, /50 etc for muted

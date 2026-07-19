@@ -28,7 +28,7 @@ export function Nav() {
         className={cn(
           'transition-all duration-300',
           scrolled
-            ? 'border-b border-ink/[0.08] bg-paper/80 backdrop-blur-xl'
+            ? 'border-b border-ink/[0.08] bg-paper'
             : 'border-b border-transparent bg-transparent',
         )}
       >
@@ -73,7 +73,7 @@ export function Nav() {
 
         {/* mobile menu */}
         {open && (
-          <div className="border-t border-ink/[0.08] bg-paper/95 px-5 pb-6 pt-2 backdrop-blur-xl md:hidden">
+          <div className="border-t border-ink/[0.08] bg-paper px-5 pb-6 pt-2 md:hidden">
             <ul className="flex flex-col">
               {LINKS.map((l) => (
                 <li key={l.href}>
