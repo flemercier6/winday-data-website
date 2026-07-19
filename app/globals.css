@@ -1,0 +1,168 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------------------------------------------------ */
+/* Winday Data — semantic CSS variables (single source for inline/SVG) */
+/* ------------------------------------------------------------------ */
+:root {
+  --font-sans: "Instrument Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Charis SIL", Charter, Georgia, "Times New Roman", serif;
+
+  /* text */
+  --text-primary: #1f1e1d;
+  --text-secondary: #6e6d66;
+  --text-muted: #9b9a93;
+  --text-inverse: #faf9f5;
+  --text-brand: #2e5f9c;
+
+  /* backgrounds */
+  --bg-page: #faf9f5;
+  --bg-surface: #faf9f5;
+  --bg-surface-raised: #f5f4ef;
+  --bg-surface-hover: #f0eee9;
+  --bg-inset: #e8e6e0;
+  --bg-inverse: #1f1e1d;
+
+  /* borders */
+  --border-subtle: #e8e6e0;
+  --border-default: #d6d3cb;
+  --border-strong: #b8b7b0;
+  --border-focus: #3670b2;
+
+  /* brand */
+  --brand-solid: #3670b2;
+  --brand-hover: #2e5f9c;
+  --brand-subtle: #e9f0f8;
+
+  /* status */
+  --success: #4e7358;
+  --warning: #b5893c;
+  --danger: #b4553f;
+  --info: #3670b2;
+
+  /* pacing */
+  --pacing-nominal: #3670b2;
+  --pacing-over: #b5893c;
+  --pacing-under: #b4553f;
+  --pacing-track: #e8e6e0;
+
+  /* charts */
+  --chart-1: #3670b2;
+  --chart-2: #b5893c;
+  --chart-3: #4e7358;
+  --chart-4: #b4553f;
+  --chart-5: #7c4a6b;
+  --chart-6: #5b6b7c;
+  --chart-grid: #e8e6e0;
+  --chart-axis: #9b9a93;
+}
+
+@layer base {
+  * {
+    border-color: var(--border-default);
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 96px;
+  }
+
+  body {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    font-feature-settings: "cv11", "ss01";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Tabular numbers everywhere data is shown (DS rule) */
+  .tabular {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+  }
+
+  ::selection {
+    background-color: #cbddef; /* blue-200 */
+    color: #1e3c63; /* blue-900 */
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--border-focus);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  /* Serif display headings — Charis SIL */
+  .font-display {
+    font-family: var(--font-serif);
+    letter-spacing: -0.005em;
+    font-weight: 400;
+  }
+
+  /* Editorial helpers */
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  /* Hairline used across product UI (color carries hierarchy, not thickness) */
+  .hairline {
+    border: 1px solid var(--border-default);
+  }
+
+  /* Range slider (Budget Planner) — brand blue thumb + track */
+  .win-range {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--bg-inset);
+    outline: none;
+    cursor: pointer;
+  }
+  .win-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 16px;
+    width: 16px;
+    border-radius: 999px;
+    background: var(--brand-solid);
+    border: 2px solid #fff;
+    box-shadow: 0 1px 3px rgba(31, 30, 29, 0.2);
+  }
+  .win-range::-moz-range-thumb {
+    height: 14px;
+    width: 14px;
+    border-radius: 999px;
+    background: var(--brand-solid);
+    border: 2px solid #fff;
+  }
+
+  /* Subtle top-fade grain overlay for background-image containers */
+  .bg-noise {
+    background-image: radial-gradient(
+      rgba(31, 30, 29, 0.035) 1px,
+      transparent 1px
+    );
+    background-size: 3px 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
