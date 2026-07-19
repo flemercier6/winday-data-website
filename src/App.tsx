@@ -1,6 +1,7 @@
 import { Nav } from './components/Nav'
 import { Hero } from './components/Hero'
 import { LogoMarquee } from './components/LogoMarquee'
+import { Capabilities } from './components/sections/Capabilities'
 import { Platforms } from './components/sections/Platforms'
 import { Workspaces } from './components/sections/Workspaces'
 import { Mcp } from './components/sections/Mcp'
@@ -17,6 +18,7 @@ export default function App() {
       <main>
         <Hero />
         <LogoMarquee />
+        <Capabilities />
         <Platforms />
         <Workspaces />
         <Mcp />
