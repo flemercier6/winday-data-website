@@ -4,6 +4,35 @@
 
 @layer base {
   :root {
+    /* Light theme — RGB triplets consumed by the Tailwind color tokens */
+    --paper: 245 244 240;
+    --surface: 242 241 237;
+    --chalk: 230 229 224;
+    --ink: 38 37 30;
+    --accent: 63 125 91;
+    --accent-warm: 176 132 66;
+    color-scheme: light;
+  }
+
+  .dark {
+    /* Dark theme — warm near-black system (aligned with the app's dark palette) */
+    --paper: 38 38 36; /* sand900  #262624 */
+    --surface: 48 48 46; /* sand850  #30302E */
+    --chalk: 58 58 55; /* sand800  #3A3A37 */
+    --ink: 245 244 239; /* sand100  #F5F4EF */
+    --accent: 124 160 133; /* sage400  #7CA085 */
+    --accent-warm: 217 179 107; /* ochre400 #D9B36B */
+    color-scheme: dark;
+  }
+
+  /* Product previews stay a light "screenshot" island in either theme */
+  .force-light {
+    --paper: 245 244 240;
+    --surface: 242 241 237;
+    --chalk: 230 229 224;
+    --ink: 38 37 30;
+    --accent: 63 125 91;
+    --accent-warm: 176 132 66;
     color-scheme: light;
   }
 
@@ -20,13 +49,13 @@
   }
 
   ::selection {
-    background: rgba(63, 125, 91, 0.18);
-    color: #26251e;
+    background: rgb(var(--accent) / 0.18);
+    color: rgb(var(--ink));
   }
 
   /* Visible focus for keyboard nav (UX checklist) */
   :focus-visible {
-    outline: 2px solid #26251e;
+    outline: 2px solid rgb(var(--ink));
     outline-offset: 2px;
     border-radius: 4px;
   }
@@ -36,9 +65,9 @@
     height: 10px;
   }
   ::-webkit-scrollbar-thumb {
-    background: rgba(38, 37, 30, 0.18);
+    background: rgb(var(--ink) / 0.18);
     border-radius: 999px;
-    border: 2px solid #f7f7f4;
+    border: 2px solid rgb(var(--paper));
   }
 }
 
@@ -75,13 +104,17 @@
   }
   .btn-secondary {
     @apply btn bg-chalk text-ink;
-    border: 1px solid rgba(38, 37, 30, 0.06);
+    border: 1px solid rgb(var(--ink) / 0.06);
   }
   .btn-secondary:hover {
-    background: #dedcd5;
+    background: rgb(var(--chalk));
+    filter: brightness(0.96);
+  }
+  .dark .btn-secondary:hover {
+    filter: brightness(1.1);
   }
   .btn-ghost {
-    @apply btn bg-transparent text-ink hover:bg-black/[0.04];
+    @apply btn bg-transparent text-ink hover:bg-ink/[0.06];
   }
 
   .link-arrow {

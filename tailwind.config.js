@@ -1,16 +1,18 @@
 /** @type {import('tailwindcss').Config} */
 export default {
+  darkMode: 'class',
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
       colors: {
-        // Winday Data design system (from Figma design system)
-        paper: '#f5f4f0', // main page background (matches the footer tone)
-        surface: '#f2f1ed', // container / card background
-        chalk: '#e6e5e0', // secondary button / subtle fill
-        ink: '#26251e', // primary text (warm near-black) — use /60, /50 etc for muted
-        accent: '#3f7d5b', // botanical green accent pulled from the painterly bg palette
-        'accent-warm': '#b08442', // warm ochre accent (secondary)
+        // Winday Data design system — values are CSS variables (RGB triplets)
+        // defined in index.css for light / dark, so every utility flips theme.
+        paper: 'rgb(var(--paper) / <alpha-value>)', // main page background
+        surface: 'rgb(var(--surface) / <alpha-value>)', // container / card background
+        chalk: 'rgb(var(--chalk) / <alpha-value>)', // secondary button / subtle fill
+        ink: 'rgb(var(--ink) / <alpha-value>)', // primary text — use /60, /50 for muted
+        accent: 'rgb(var(--accent) / <alpha-value>)', // botanical green accent
+        'accent-warm': 'rgb(var(--accent-warm) / <alpha-value>)', // warm ochre accent
       },
       fontFamily: {
         display: ['Charter', '"Source Serif 4 Variable"', 'Georgia', 'Cambria', 'serif'],
@@ -21,7 +23,7 @@ export default {
         tightest: '-0.03em',
       },
       borderColor: {
-        DEFAULT: 'rgba(38, 37, 30, 0.10)',
+        DEFAULT: 'rgb(var(--ink) / 0.1)',
       },
       boxShadow: {
         // floating browser card shadow from the Figma hero

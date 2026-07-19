@@ -21,7 +21,9 @@ export function ProductFrame({ children, url, className, tone = 'paper' }: Produ
   return (
     <div
       className={cn(
-        'relative flex min-w-0 flex-col overflow-hidden rounded-card shadow-float',
+        // force-light keeps every product preview a light "screenshot" island,
+        // regardless of the page theme
+        'force-light relative flex min-w-0 flex-col overflow-hidden rounded-card shadow-float',
         'ring-1 ring-ink/10',
         body,
         className,

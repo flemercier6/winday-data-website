@@ -42,7 +42,7 @@ export function Nav() {
               <li key={l.href}>
                 <a
                   href={l.href}
-                  className="rounded-full px-3.5 py-2 text-[15px] font-medium text-ink/70 transition-colors duration-200 hover:bg-black/[0.04] hover:text-ink"
+                  className="rounded-full px-3.5 py-2 text-[15px] font-medium text-ink/70 transition-colors duration-200 hover:bg-ink/[0.06] hover:text-ink"
                 >
                   {l.label}
                 </a>
@@ -63,7 +63,7 @@ export function Nav() {
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}
-            className="grid h-10 w-10 place-items-center rounded-full text-ink transition-colors hover:bg-black/[0.05] md:hidden"
+            className="grid h-10 w-10 place-items-center rounded-full text-ink transition-colors hover:bg-ink/[0.06] md:hidden"
             aria-label={open ? 'Close menu' : 'Open menu'}
             aria-expanded={open}
           >
@@ -80,7 +80,7 @@ export function Nav() {
                   <a
                     href={l.href}
                     onClick={() => setOpen(false)}
-                    className="block rounded-xl px-3 py-3 text-[17px] font-medium text-ink/80 hover:bg-black/[0.04]"
+                    className="block rounded-xl px-3 py-3 text-[17px] font-medium text-ink/80 hover:bg-ink/[0.06]"
                   >
                     {l.label}
                   </a>

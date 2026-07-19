@@ -1,4 +1,5 @@
 import { Wordmark } from './ui/Wordmark'
+import { ThemeToggle } from './ui/ThemeToggle'
 
 const COLUMNS: { title: string; links: string[] }[] = [
   { title: 'Product', links: ['Platforms', 'Workspaces', 'MCP connector', 'Budget planner', 'Roadmap'] },
@@ -43,10 +44,13 @@ export function Footer() {
 
         <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-ink/[0.08] pt-6 text-[13px] text-ink/45 sm:flex-row sm:items-center">
           <span>© {2026} Winday. All rights reserved.</span>
-          <span className="flex items-center gap-2">
-            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-            All systems operational
-          </span>
+          <div className="flex items-center gap-5">
+            <span className="flex items-center gap-2">
+              <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+              All systems operational
+            </span>
+            <ThemeToggle />
+          </div>
         </div>
       </div>
     </footer>
