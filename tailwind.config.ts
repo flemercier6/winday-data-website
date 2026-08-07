@@ -80,6 +80,13 @@ const config: Config = {
           600: "#7c4a6b",
           700: "#633856",
         },
+        // Status ramp of the current app DS — the "Active" tag in the product
+        // demos uses fern so it matches the running app exactly.
+        fern: {
+          200: "#c6e7d2",
+          600: "#277c4d",
+          800: "#173f2b",
+        },
         slate: {
           100: "#ebeef1",
           200: "#cad2d9",

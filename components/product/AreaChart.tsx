@@ -4,7 +4,7 @@ import { useId } from "react";
 import { motion } from "framer-motion";
 
 /** Smooth Catmull-Rom → cubic Bézier path through points. */
-function smoothPath(pts: { x: number; y: number }[]): string {
+export function smoothPath(pts: { x: number; y: number }[]): string {
   if (pts.length < 2) return "";
   const d: string[] = [`M ${pts[0].x} ${pts[0].y}`];
   for (let i = 0; i < pts.length - 1; i++) {

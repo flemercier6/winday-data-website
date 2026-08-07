@@ -57,10 +57,11 @@ export function Hero() {
         </Reveal>
       </div>
 
-      {/* Product container on painterly background */}
+      {/* Product container on painterly background. Tighter padding than the
+          feature scenes: the dashboard replica needs the width to breathe. */}
       <Reveal delay={0.2} y={28}>
-        <div className="mx-auto mt-14 max-w-[1120px] px-5 lg:px-8">
-          <ProductScene variant="sky">
+        <div className="mx-auto mt-14 max-w-content px-5 lg:px-8">
+          <ProductScene variant="sky" padded={false} className="p-4 sm:p-6">
             <BrowserFrame>
               <DashboardDemo />
             </BrowserFrame>
