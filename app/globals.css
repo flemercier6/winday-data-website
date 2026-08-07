@@ -113,6 +113,12 @@
     text-wrap: pretty;
   }
 
+  /* Data tables: a hairline between every column but the last (app parity) */
+  .table-dividers th:not(:last-child),
+  .table-dividers td:not(:last-child) {
+    border-right: 1px solid var(--border-subtle);
+  }
+
   /* Hairline used across product UI (color carries hierarchy, not thickness) */
   .hairline {
     border: 1px solid var(--border-default);
